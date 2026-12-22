@@ -1,5 +1,5 @@
 ---
-title: "Shutdown Asperger"
+title: "Shutdown Asperger: qué es y por qué ocurre"
 description: "Todo lo que necesitas saber sobre shutdown asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Regulación emocional Asperger"
 related: ["masking-asperger", "small-talk-asperger", "stimming-asperger"]

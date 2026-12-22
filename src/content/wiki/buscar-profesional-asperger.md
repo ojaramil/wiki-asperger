@@ -1,5 +1,5 @@
 ---
-title: "Buscar Profesional Asperger"
+title: "Cómo buscar un profesional que conozca el Asperger"
 description: "Todo lo que necesitas saber sobre buscar profesional asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Diagnóstico Asperger"
 related: ["amistad-asperger", "literalidad-asperger", "small-talk-asperger"]

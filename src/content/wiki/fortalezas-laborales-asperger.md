@@ -1,5 +1,5 @@
 ---
-title: "Fortalezas Laborales Asperger"
+title: "Fortalezas laborales de las personas Asperger"
 description: "Todo lo que necesitas saber sobre fortalezas laborales asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Trabajo y vida adulta Asperger"
 related: ["entornos-laborales-asperger", "buscar-profesional-asperger", "comunidad-asperger"]

@@ -1,5 +1,5 @@
 ---
-title: "Cerebro Asperger"
+title: "El cerebro Asperger: cómo procesa el mundo"
 description: "El cerebro Asperger no es un cerebro defectuoso: es un cerebro con un sistema operativo diferente. Procesa el mundo con más detalle, más profundidad y menos filtros sociales automáticos."
 cluster: "Fundamentos del perfil Asperger"
 related: ["comunicacion-asperger", "revista-asperger-para-asperger", "senales-sociales-asperger", "alexitimia-asperger", "rigidez-cognitiva-asperger"]

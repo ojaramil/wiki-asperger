@@ -1,5 +1,5 @@
 ---
-title: "Intimidad Emocional Asperger"
+title: "Intimidad emocional y Asperger"
 description: "Todo lo que necesitas saber sobre intimidad emocional asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Relaciones y pareja Asperger"
 related: ["conflictos-pareja-asperger", "rupturas-asperger", "trabajo-asperger"]

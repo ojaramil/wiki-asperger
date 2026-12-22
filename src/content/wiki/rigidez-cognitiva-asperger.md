@@ -1,5 +1,5 @@
 ---
-title: "Rigidez Cognitiva Asperger"
+title: "Rigidez cognitiva en el Asperger: qué es"
 description: "Todo lo que necesitas saber sobre rigidez cognitiva asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Experiencia interna Asperger"
 related: ["perfil-neurocognitivo-asperger", "shutdown-asperger", "rechazo-social-asperger"]

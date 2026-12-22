@@ -1,5 +1,5 @@
 ---
-title: "Sobreexplicacion Asperger"
+title: "Sobreexplicación: por qué explicas de más"
 description: "Todo lo que necesitas saber sobre sobreexplicacion asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Comunicación Asperger"
 related: ["pensamiento-sistematico-asperger", "rupturas-asperger", "recuperacion-burnout-asperger"]

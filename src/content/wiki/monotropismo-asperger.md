@@ -1,5 +1,5 @@
 ---
-title: "Monotropismo Asperger"
+title: "Monotropismo: la atención en el Asperger"
 description: "Todo lo que necesitas saber sobre monotropismo asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Comunicación Asperger"
 related: ["fortalezas-asperger", "meltdown-asperger", "perfil-neurocognitivo-asperger"]

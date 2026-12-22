@@ -1,5 +1,5 @@
 ---
-title: "Autodiagnostico Asperger"
+title: "Autodiagnóstico de Asperger: cuándo tiene sentido"
 description: "Todo lo que necesitas saber sobre autodiagnostico asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Diagnóstico Asperger"
 related: ["comunidad-asperger", "espacios-seguros-asperger", "recuperacion-burnout-asperger"]

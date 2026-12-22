@@ -1,5 +1,5 @@
 ---
-title: "Autenticamente Capaces"
+title: "Auténticamente Capaces: empleo y perfil Asperger"
 description: "Bolsa de empleo para el perfil Asperger donde los empleadores buscan ese procesamiento específico. La autenticidad no es un obstáculo: es la competencia."
 cluster: "Soluciones"
 related: ["plan-embajador-asperger", "trabajo-asperger", "fortalezas-asperger"]

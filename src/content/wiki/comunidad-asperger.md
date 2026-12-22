@@ -1,5 +1,5 @@
 ---
-title: "Comunidad Asperger"
+title: "Comunidad Asperger: por qué importa"
 description: "Todo lo que necesitas saber sobre comunidad asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Vida social Asperger"
 related: ["comunicacion-directa-asperger", "burnout-asperger", "vida-post-diagnostico-asperger"]

@@ -1,5 +1,5 @@
 ---
-title: "Stimming Asperger"
+title: "Stimming en el Asperger: qué es"
 description: "Todo lo que necesitas saber sobre stimming asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Experiencia interna Asperger"
 related: ["sarcasmo-asperger", "ansiedad-social-asperger", "autoconciencia-asperger"]

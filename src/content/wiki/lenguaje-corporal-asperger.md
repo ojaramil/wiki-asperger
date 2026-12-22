@@ -1,5 +1,5 @@
 ---
-title: "Lenguaje Corporal Asperger"
+title: "Lenguaje corporal y Asperger"
 description: "Todo lo que necesitas saber sobre lenguaje corporal asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Comunicación Asperger"
 related: ["meltdown-asperger", "emociones-asperger", "autocuidado-asperger"]

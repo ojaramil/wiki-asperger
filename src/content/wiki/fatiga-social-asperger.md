@@ -1,5 +1,5 @@
 ---
-title: "Fatiga Social Asperger"
+title: "Fatiga social en el Asperger"
 description: "La fatiga social Asperger no es introversión. Es el agotamiento neurológico que ocurre cuando el cerebro Asperger procesa un entorno social durante demasiado tiempo — aunque el evento haya sido agradable y las personas presentes sean queridas."
 cluster: "Experiencia interna Asperger"
 related: ["comunidad-asperger-para-asperger", "conflictos-pareja-asperger", "asperger-vs-autismo", "que-es-asperger"]

@@ -1,5 +1,5 @@
 ---
-title: "Mitos Asperger"
+title: "Mitos sobre el Asperger"
 description: "Todo lo que necesitas saber sobre mitos asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Fundamentos del perfil Asperger"
 related: ["comunicacion-pareja-asperger", "pensamiento-sistematico-asperger", "literalidad-asperger"]

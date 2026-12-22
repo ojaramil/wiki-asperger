@@ -1,5 +1,5 @@
 ---
-title: "Burnout Asperger"
+title: "Burnout Asperger: qué es y cómo reconocerlo"
 description: "El burnout Asperger no es cansancio. Es el colapso del sistema nervioso después de años funcionando a capacidad máxima en un mundo que no fue diseñado para él. Qué es, cómo llega y cómo se sale."
 cluster: "Experiencia interna Asperger"
 related: ["regulacion-emocional-asperger", "masking-asperger", "asperger-vs-autismo"]

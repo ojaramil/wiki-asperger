@@ -1,5 +1,5 @@
 ---
-title: "Bienestar Asperger"
+title: "Bienestar en el perfil Asperger"
 description: "Todo lo que necesitas saber sobre bienestar asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Regulación emocional Asperger"
 related: ["comunidad-asperger", "fortalezas-asperger", "alexitimia-asperger"]

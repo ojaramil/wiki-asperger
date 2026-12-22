@@ -1,5 +1,5 @@
 ---
-title: "Rechazo Social Asperger"
+title: "Rechazo social y Asperger"
 description: "Todo lo que necesitas saber sobre rechazo social asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Vida social Asperger"
 related: ["regulacion-emocional-asperger", "asperger-mujeres", "que-es-asperger"]

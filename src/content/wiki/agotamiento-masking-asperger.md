@@ -1,5 +1,5 @@
 ---
-title: "Agotamiento Masking Asperger"
+title: "Agotamiento por masking en el Asperger"
 description: "Todo lo que necesitas saber sobre agotamiento masking asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Experiencia interna Asperger"
 related: ["diagnostico-asperger", "conflictos-pareja-asperger", "emociones-asperger"]

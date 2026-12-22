@@ -1,5 +1,5 @@
 ---
-title: "Caracteristicas Asperger"
+title: "Características del Asperger"
 description: "Todo lo que necesitas saber sobre caracteristicas asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Fundamentos del perfil Asperger"
 related: ["soledad-adultos-asperger", "contacto-visual-asperger", "asperger-ninos"]

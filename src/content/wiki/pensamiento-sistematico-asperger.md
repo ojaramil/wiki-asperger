@@ -1,5 +1,5 @@
 ---
-title: "Pensamiento Sistematico Asperger"
+title: "Pensamiento sistemático en el Asperger"
 description: "Todo lo que necesitas saber sobre pensamiento sistematico asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Experiencia interna Asperger"
 related: ["que-es-asperger", "asperger-ninos", "lenguaje-corporal-asperger"]

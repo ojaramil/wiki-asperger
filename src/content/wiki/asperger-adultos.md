@@ -1,5 +1,5 @@
 ---
-title: "Asperger Adultos"
+title: "Asperger en adultos: rasgos y cómo se vive"
 description: "Todo lo que necesitas saber sobre asperger adultos. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Fundamentos del perfil Asperger"
 related: ["rupturas-asperger", "rechazo-social-asperger", "senales-sociales-asperger"]

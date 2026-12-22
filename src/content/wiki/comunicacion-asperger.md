@@ -1,5 +1,5 @@
 ---
-title: "Comunicacion Asperger"
+title: "La comunicación en el perfil Asperger"
 description: "El estilo comunicativo Asperger es directo, preciso y sin capas implícitas. No es incorrecto: es diferente. Los malentendidos no ocurren porque el perfil Asperger comunica mal — ocurren porque dos sistemas de comunicación distintos se encuentran sin un manual de traducción."
 cluster: "Comunicación Asperger"
 related: ["sobreexplicacion-asperger", "hacer-amigos-asperger", "shutdown-asperger", "autodescubrimiento-asperger"]

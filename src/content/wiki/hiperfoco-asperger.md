@@ -1,5 +1,5 @@
 ---
-title: "Hiperfoco Asperger"
+title: "Hiperfoco en el Asperger: qué es"
 description: "El hiperfoco Asperger es la capacidad del cerebro Asperger de sumergirse completamente en un tema o tarea con una concentración que no depende de esfuerzo ni disciplina. No es voluntario. Simplemente ocurre."
 cluster: "Experiencia interna Asperger"
 related: ["monotropismo-asperger", "club-social-educativo-asperger", "fatiga-social-asperger", "empatia-asperger", "regulacion-emocional-asperger"]

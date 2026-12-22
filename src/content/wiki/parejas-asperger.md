@@ -1,5 +1,5 @@
 ---
-title: "Parejas Asperger"
+title: "Parejas y Asperger"
 description: "Las relaciones de pareja con perfil Asperger funcionan cuando hay comunicación directa y expectativas explícitas. Lo que las dificulta no es falta de amor — es que el cerebro Asperger y el neurotípico procesan la intimidad y la comunicación de forma diferente."
 cluster: "Relaciones y pareja Asperger"
 related: ["masking-asperger", "relaciones-romanticas-asperger", "cambios-imprevistos-asperger"]

@@ -1,5 +1,5 @@
 ---
-title: "Neurodiversidad Asperger"
+title: "Neurodiversidad y Asperger"
 description: "Todo lo que necesitas saber sobre neurodiversidad asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Fundamentos del perfil Asperger"
 related: ["vida-post-diagnostico-asperger", "fortalezas-asperger", "sarcasmo-asperger"]

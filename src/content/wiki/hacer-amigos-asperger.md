@@ -1,5 +1,5 @@
 ---
-title: "Hacer Amigos Asperger"
+title: "Cómo hacer amigos siendo Asperger"
 description: "Hacer amigos siendo Asperger no es imposible. Es diferente. El perfil Asperger conecta profundamente cuando hay intereses compartidos y ausencia de masking — condiciones que la socialización neurotípica estándar raramente ofrece."
 cluster: "Vida social Asperger"
 related: ["comunidad-asperger-para-asperger", "rigidez-cognitiva-asperger", "amistad-asperger", "asperger-vs-autismo"]

@@ -1,5 +1,5 @@
 ---
-title: "Criterios Diagnosticos Asperger"
+title: "Criterios diagnósticos del Asperger: Gillberg y Wing"
 description: "Todo lo que necesitas saber sobre criterios diagnosticos asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Diagnóstico Asperger"
 related: ["alexitimia-asperger", "vida-post-diagnostico-asperger", "dinamica-grupos-asperger"]

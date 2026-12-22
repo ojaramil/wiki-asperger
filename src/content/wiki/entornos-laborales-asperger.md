@@ -1,5 +1,5 @@
 ---
-title: "Entornos Laborales Asperger"
+title: "Entornos laborales que funcionan para personas Asperger"
 description: "Todo lo que necesitas saber sobre entornos laborales asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Trabajo y vida adulta Asperger"
 related: ["empatia-asperger", "soledad-adultos-asperger", "cerebro-asperger"]

@@ -1,5 +1,5 @@
 ---
-title: "Small Talk Asperger"
+title: "Small talk y Asperger: la charla trivial"
 description: "Todo lo que necesitas saber sobre small talk asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Comunicación Asperger"
 related: ["mitos-asperger", "conflictos-pareja-asperger", "burnout-asperger"]

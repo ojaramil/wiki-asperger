@@ -1,5 +1,5 @@
 ---
-title: "Malentendidos Asperger"
+title: "Malentendidos en el perfil Asperger"
 description: "Todo lo que necesitas saber sobre malentendidos asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Comunicación Asperger"
 related: ["fatiga-social-asperger", "diagnostico-tardio-asperger", "sarcasmo-asperger"]

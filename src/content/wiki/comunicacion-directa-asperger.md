@@ -1,5 +1,5 @@
 ---
-title: "Comunicacion Directa Asperger"
+title: "Comunicación directa en el Asperger"
 description: "Todo lo que necesitas saber sobre comunicacion directa asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Comunicación Asperger"
 related: ["asperger-mujeres", "fatiga-social-asperger", "parejas-asperger"]

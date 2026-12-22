@@ -1,5 +1,5 @@
 ---
-title: "Literalidad Asperger"
+title: "Literalidad en el Asperger"
 description: "La literalidad Asperger no es un problema de comunicación: es una forma distinta de procesar el lenguaje. El cerebro Asperger toma las palabras por su significado exacto — y eso tiene consecuencias en ambas direcciones."
 cluster: "Comunicación Asperger"
 related: ["intereses-especiales-asperger", "comunidad-asperger", "asperger-ninos"]

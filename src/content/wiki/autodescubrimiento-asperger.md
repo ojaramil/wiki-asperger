@@ -1,5 +1,5 @@
 ---
-title: "Autodescubrimiento Asperger"
+title: "Autodescubrimiento Asperger: reconocerte en el espectro"
 description: "El autodescubrimiento Asperger es el proceso de reconocerse en el perfil — a través de una lectura, un video, una conversación — y sentir que algo que no tenía nombre de repente lo tiene. No requiere un diagnóstico formal para ser real."
 cluster: "Diagnóstico Asperger"
 related: ["identidad-asperger", "revista-asperger-para-asperger", "buscar-profesional-asperger", "sensibilidad-sensorial-asperger", "intereses-especiales-asperger"]

@@ -1,5 +1,5 @@
 ---
-title: "Comunicacion Pareja Asperger"
+title: "Comunicación en pareja cuando uno es Asperger"
 description: "Todo lo que necesitas saber sobre comunicacion pareja asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Relaciones y pareja Asperger"
 related: ["masking-asperger", "pertenencia-asperger", "asperger-adultos"]

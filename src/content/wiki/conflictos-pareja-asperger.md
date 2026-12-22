@@ -1,5 +1,5 @@
 ---
-title: "Conflictos Pareja Asperger"
+title: "Conflictos de pareja y Asperger"
 description: "Todo lo que necesitas saber sobre conflictos pareja asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Relaciones y pareja Asperger"
 related: ["amistad-asperger", "fortalezas-laborales-asperger", "bienestar-asperger"]

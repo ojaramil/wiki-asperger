@@ -1,5 +1,5 @@
 ---
-title: "Autocuidado Asperger"
+title: "Autocuidado en el perfil Asperger"
 description: "Todo lo que necesitas saber sobre autocuidado asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Regulación emocional Asperger"
 related: ["comunidad-asperger", "contacto-visual-asperger", "masking-asperger"]

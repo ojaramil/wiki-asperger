@@ -1,5 +1,5 @@
 ---
-title: "Relaciones Romanticas Asperger"
+title: "Relaciones románticas y Asperger"
 description: "Todo lo que necesitas saber sobre relaciones romanticas asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Relaciones y pareja Asperger"
 related: ["cerebro-asperger", "soledad-adultos-asperger", "espacios-seguros-asperger"]

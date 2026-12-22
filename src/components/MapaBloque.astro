@@ -1,0 +1,56 @@
+---
+interface Props { cluster?: string }
+const { cluster } = Astro.props;
+
+const pasos = [
+  { letra: 'M', nombre: 'Me acepto y me comprendo' },
+  { letra: 'A', nombre: 'Aprendo a estructurarme' },
+  { letra: 'P', nombre: 'Pertenezco y participo' },
+  { letra: 'A', nombre: 'Avanzo con propósito' },
+];
+
+// Paso de M.A.P.A. al que pertenece cada grupo de temas (índice en `pasos`)
+const pasoPorCluster: Record<string, number> = {
+  'Fundamentos del perfil Asperger': 0,
+  'Diagnóstico Asperger': 0,
+  'Experiencia interna Asperger': 0,
+  'Regulación emocional Asperger': 1,
+  'Comunicación Asperger': 1,
+  'Vida social Asperger': 2,
+  'Relaciones y pareja Asperger': 2,
+  'Trabajo y vida adulta Asperger': 3,
+};
+const actual = cluster !== undefined ? pasoPorCluster[cluster] : undefined;
+---
+
+{actual !== undefined && (
+  <aside class="mapa" aria-label="Asperger para Asperger M.A.P.A.">
+    <p class="mapa-eyebrow">Asperger para Asperger® M.A.P.A.</p>
+    <p class="mapa-texto">
+      Este tema es parte del paso <strong>«{pasos[actual].nombre}»</strong> de M.A.P.A.:
+      un camino en cuatro pasos, desde la experiencia neurodivergente / Espectro Autista.
+    </p>
+    <ol class="mapa-pasos">
+      {pasos.map((p, i) => (
+        <li class={i === actual ? 'activo' : ''}><span>{p.letra}</span>{p.nombre}</li>
+      ))}
+    </ol>
+    <p class="mapa-acciones">
+      <a class="mapa-btn" href="https://www.aspergerparaasperger.org/mapa/">Conoce M.A.P.A. →</a>
+      <a class="mapa-link" href="https://lp.aspergerparaasperger.org/says1et5">Descarga la guía gratis</a>
+    </p>
+  </aside>
+)}
+
+<style>
+.mapa { background: #191f35; color: #fff; border-radius: 16px; padding: 28px; margin: 48px 0 32px; }
+.mapa-eyebrow { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.7); margin: 0 0 10px; }
+.mapa-texto { color: #fff; margin: 0 0 18px; line-height: 1.55; }
+.mapa-pasos { list-style: none; padding: 0; margin: 0 0 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+.mapa-pasos li { border: 1px solid rgba(255,255,255,.2); border-radius: 10px; padding: 10px 12px; font-size: 14px; color: rgba(255,255,255,.75); display: flex; gap: 10px; align-items: center; }
+.mapa-pasos li span { font-weight: 800; font-size: 18px; }
+.mapa-pasos li.activo { background: #fff; color: #191f35; border-color: #fff; font-weight: 600; }
+.mapa-acciones { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin: 0; }
+.mapa-btn { background: #fff; color: #191f35; font-weight: 700; padding: 11px 22px; border-radius: 50px; text-decoration: none; }
+.mapa-link { color: #fff; text-decoration: underline; }
+</style>

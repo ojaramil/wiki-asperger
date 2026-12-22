@@ -1,5 +1,5 @@
 ---
-title: "Pertenencia Asperger"
+title: "Pertenencia y Asperger"
 description: "Todo lo que necesitas saber sobre pertenencia asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Vida social Asperger"
 related: ["adaptaciones-laborales-asperger", "intereses-especiales-asperger", "neurodiversidad-asperger"]

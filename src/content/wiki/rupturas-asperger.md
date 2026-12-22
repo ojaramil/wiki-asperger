@@ -1,5 +1,5 @@
 ---
-title: "Rupturas Asperger"
+title: "Rupturas de pareja y Asperger"
 description: "Todo lo que necesitas saber sobre rupturas asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Relaciones y pareja Asperger"
 related: ["parejas-asperger", "asperger-mujeres", "hiperfoco-asperger"]

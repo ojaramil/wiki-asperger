@@ -1,5 +1,5 @@
 ---
-title: "Pragmatica Social Asperger"
+title: "Pragmática social en el Asperger"
 description: "Todo lo que necesitas saber sobre pragmatica social asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Comunicación Asperger"
 related: ["intimidad-emocional-asperger", "estrategias-regulacion-asperger", "trabajos-ideales-asperger"]

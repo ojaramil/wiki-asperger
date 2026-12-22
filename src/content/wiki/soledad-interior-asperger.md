@@ -1,5 +1,5 @@
 ---
-title: "Soledad Interior Asperger"
+title: "Soledad interior: sentirse solo en compañía"
 description: "Todo lo que necesitas saber sobre soledad interior asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Experiencia interna Asperger"
 related: ["diagnostico-asperger", "sarcasmo-asperger", "fortalezas-asperger"]

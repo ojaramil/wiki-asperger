@@ -1,5 +1,5 @@
 ---
-title: "Empatia Asperger"
+title: "¿Las personas Asperger tienen empatía?"
 description: "Todo lo que necesitas saber sobre empatia asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Comunicación Asperger"
 related: ["senales-sociales-asperger", "perfil-neurocognitivo-asperger", "alexitimia-asperger"]

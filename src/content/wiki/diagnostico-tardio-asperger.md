@@ -1,5 +1,5 @@
 ---
-title: "Diagnostico Tardio Asperger"
+title: "Diagnóstico tardío de Asperger en adultos"
 description: "El diagnóstico tardío de Asperger es recibir en la adultez el nombre de algo que has sido toda la vida. No cambia quién eres. Cambia cómo entiendes todo lo que ya viviste."
 cluster: "Diagnóstico Asperger"
 related: ["agotamiento-masking-asperger", "hacer-amigos-asperger", "caracteristicas-asperger"]

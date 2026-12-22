@@ -1,5 +1,5 @@
 ---
-title: "Perfil Neurocognitivo Asperger"
+title: "El perfil neurocognitivo Asperger"
 description: "Todo lo que necesitas saber sobre perfil neurocognitivo asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Fundamentos del perfil Asperger"
 related: ["pertenencia-asperger", "intimidad-emocional-asperger", "rechazo-social-asperger"]

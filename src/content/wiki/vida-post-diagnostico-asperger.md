@@ -1,5 +1,5 @@
 ---
-title: "Vida Post Diagnostico Asperger"
+title: "La vida después del diagnóstico de Asperger"
 description: "Todo lo que necesitas saber sobre vida post diagnostico asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Diagnóstico Asperger"
 related: ["meltdown-asperger", "agotamiento-masking-asperger", "soledad-interior-asperger"]

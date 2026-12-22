@@ -1,5 +1,5 @@
 ---
-title: "Diagnostico Asperger"
+title: "Diagnóstico de Asperger: cómo se diagnostica"
 description: "Todo lo que necesitas saber sobre diagnostico asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Diagnóstico Asperger"
 related: ["autoconciencia-asperger", "mitos-asperger", "que-es-asperger"]

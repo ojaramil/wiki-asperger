@@ -1,5 +1,5 @@
 ---
-title: "Intereses Especiales Asperger"
+title: "Intereses especiales en el Asperger"
 description: "Los intereses especiales Asperger no son hobbies: son el territorio donde el cerebro Asperger opera con máxima energía, máxima concentración y máxima identidad. No son una excentricidad. Son una forma fundamental de estar en el mundo."
 cluster: "Experiencia interna Asperger"
 related: ["fatiga-social-asperger", "sarcasmo-asperger", "asperger-mujeres"]

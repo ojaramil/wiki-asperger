@@ -1,5 +1,5 @@
 ---
-title: "Masking Asperger"
+title: "Masking en el Asperger: qué es y por qué agota"
 description: "El masking Asperger es el proceso de suprimir o modificar el comportamiento natural del perfil Asperger para adaptarse a las expectativas del entorno neurotípico. Puede ser consciente o completamente automático. Siempre tiene un coste."
 cluster: "Experiencia interna Asperger"
 related: ["plan-embajador-asperger", "empatia-asperger", "recuperacion-burnout-asperger", "asperger-ninos"]

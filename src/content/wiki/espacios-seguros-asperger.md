@@ -1,5 +1,5 @@
 ---
-title: "Espacios Seguros Asperger"
+title: "Espacios seguros para personas Asperger"
 description: "Todo lo que necesitas saber sobre espacios seguros asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Regulación emocional Asperger"
 related: ["comunidad-asperger", "conflictos-pareja-asperger", "burnout-asperger"]

@@ -1,5 +1,5 @@
 ---
-title: "Sobrecarga Sensorial Asperger"
+title: "Sobrecarga sensorial en el Asperger"
 description: "La sobrecarga sensorial Asperger no es que 'le molesta el ruido'. Es que el sistema nervioso Asperger procesa los estímulos del entorno con una intensidad que el cerebro neurotípico no experimenta. No es exageración. Es neurología."
 cluster: "Experiencia interna Asperger"
 related: ["escudo-seguro-asperger", "fatiga-social-asperger", "que-es-asperger", "perfil-neurocognitivo-asperger"]

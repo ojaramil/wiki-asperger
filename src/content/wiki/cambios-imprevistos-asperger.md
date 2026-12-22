@@ -1,5 +1,5 @@
 ---
-title: "Cambios Imprevistos Asperger"
+title: "Cambios imprevistos y Asperger"
 description: "Todo lo que necesitas saber sobre cambios imprevistos asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Trabajo y vida adulta Asperger"
 related: ["autoconciencia-asperger", "diagnostico-asperger", "burnout-asperger"]

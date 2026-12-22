@@ -1,5 +1,5 @@
 ---
-title: "Asperger Vs Autismo"
+title: "Asperger y autismo: ¿es lo mismo? Diferencias"
 description: "Todo lo que necesitas saber sobre asperger vs autismo. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Fundamentos del perfil Asperger"
 related: ["fortalezas-laborales-asperger", "amistad-asperger", "intereses-especiales-asperger"]

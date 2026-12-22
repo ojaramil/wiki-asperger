@@ -1,5 +1,5 @@
 ---
-title: "Libros de Asperger y Autismo"
+title: "Libros de Asperger y autismo"
 description: "Bibliografía curada con criterio de voz interna. Libros sobre el perfil Asperger escritos para quien lo vive, no para quien lo estudia desde afuera."
 cluster: "Soluciones"
 related: ["revista-asperger-para-asperger", "cerebro-asperger", "autodiagnostico-asperger"]

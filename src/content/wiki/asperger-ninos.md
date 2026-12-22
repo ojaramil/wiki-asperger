@@ -1,5 +1,5 @@
 ---
-title: "Asperger Ninos"
+title: "Asperger en niños: qué está pasando realmente"
 description: "Todo lo que necesitas saber sobre asperger ninos. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Fundamentos del perfil Asperger"
 related: ["ansiedad-social-asperger", "asperger-vs-autismo", "soledad-adultos-asperger"]

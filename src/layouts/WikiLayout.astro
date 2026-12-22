@@ -3,6 +3,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import NotaClinica from '../components/NotaClinica.astro';
 import EcosistemaLinks from '../components/EcosistemaLinks.astro';
+import MapaBloque from '../components/MapaBloque.astro';
 import '../styles/global.css';
 
 const { title, description, slug, cluster, bloques, schema_questions } = Astro.props;
@@ -97,8 +98,11 @@ if (schema_questions && schema_questions.length > 0) {
         <p class="article-eyebrow" style={`color: ${color}`}>{label}</p>
       )}
 
+      <h1 class="article-title">{title}</h1>
+
       <slot />
 
+      <MapaBloque cluster={cluster} />
       <EcosistemaLinks bloques={bloques || []} />
       <NotaClinica />
     </article>

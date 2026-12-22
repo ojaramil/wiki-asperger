@@ -1,5 +1,5 @@
 ---
-title: "Ansiedad Social Asperger"
+title: "Ansiedad social y Asperger"
 description: "La ansiedad social Asperger no es timidez. Es el resultado acumulado de años procesando un mundo social que no estaba diseñado para el cerebro Asperger — con sus reglas implícitas, sus malentendidos frecuentes y su coste constante de adaptación."
 cluster: "Vida social Asperger"
 related: ["comunidad-asperger", "literalidad-asperger", "intimidad-emocional-asperger"]

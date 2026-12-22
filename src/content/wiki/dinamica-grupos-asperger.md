@@ -1,5 +1,5 @@
 ---
-title: "Dinamica Grupos Asperger"
+title: "Dinámica de grupos y Asperger"
 description: "Todo lo que necesitas saber sobre dinamica grupos asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Vida social Asperger"
 related: ["senales-sociales-asperger", "cambios-imprevistos-asperger", "rutinas-asperger"]

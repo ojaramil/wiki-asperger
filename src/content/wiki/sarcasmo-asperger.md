@@ -1,5 +1,5 @@
 ---
-title: "Sarcasmo Asperger"
+title: "Sarcasmo y Asperger: por qué cuesta entenderlo"
 description: "Todo lo que necesitas saber sobre sarcasmo asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Comunicación Asperger"
 related: ["bienestar-asperger", "asperger-ninos", "contacto-visual-asperger"]

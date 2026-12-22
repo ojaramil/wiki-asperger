@@ -1,5 +1,5 @@
 ---
-title: "Amistad Asperger"
+title: "La amistad en el perfil Asperger"
 description: "Todo lo que necesitas saber sobre amistad asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Vida social Asperger"
 related: ["soledad-interior-asperger", "asperger-vs-autismo", "buscar-profesional-asperger"]

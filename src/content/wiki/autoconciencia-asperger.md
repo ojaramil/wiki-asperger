@@ -1,5 +1,5 @@
 ---
-title: "Autoconciencia Asperger"
+title: "Autoconciencia en el Asperger"
 description: "Todo lo que necesitas saber sobre autoconciencia asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Experiencia interna Asperger"
 related: ["mitos-asperger", "diagnostico-tardio-asperger", "sobrecarga-sensorial-asperger"]

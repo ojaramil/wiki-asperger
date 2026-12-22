@@ -1,5 +1,5 @@
 ---
-title: "Fortalezas Asperger"
+title: "Fortalezas del perfil Asperger"
 description: "Las fortalezas del perfil Asperger no son compensaciones ni consuelos. Son consecuencias directas del mismo cerebro que también genera las dificultades. Reales, documentadas y específicas — no una lista de superpoderes."
 cluster: "Fundamentos del perfil Asperger"
 related: ["autenticamente-capaces", "empatia-asperger", "mitos-asperger", "pensamiento-sistematico-asperger"]

@@ -1,5 +1,5 @@
 ---
-title: "Senales Sociales Asperger"
+title: "Señales sociales y Asperger"
 description: "Todo lo que necesitas saber sobre senales sociales asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Vida social Asperger"
 related: ["citas-asperger", "rutinas-asperger", "conflictos-pareja-asperger"]

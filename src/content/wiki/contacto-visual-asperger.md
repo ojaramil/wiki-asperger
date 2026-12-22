@@ -1,5 +1,5 @@
 ---
-title: "Contacto Visual Asperger"
+title: "Contacto visual y Asperger"
 description: "Todo lo que necesitas saber sobre contacto visual asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Comunicación Asperger"
 related: ["meltdown-asperger", "small-talk-asperger", "perfil-neurocognitivo-asperger"]

@@ -1,5 +1,5 @@
 ---
-title: "Adaptaciones Laborales Asperger"
+title: "Adaptaciones laborales para personas Asperger"
 description: "Todo lo que necesitas saber sobre adaptaciones laborales asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Trabajo y vida adulta Asperger"
 related: ["diagnostico-asperger", "amistad-asperger", "estrategias-regulacion-asperger"]

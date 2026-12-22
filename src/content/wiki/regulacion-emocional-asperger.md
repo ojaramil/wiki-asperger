@@ -1,5 +1,5 @@
 ---
-title: "Regulacion Emocional Asperger"
+title: "Regulación emocional en el Asperger"
 description: "La regulación emocional en el perfil Asperger requiere más recursos y más tiempo que en el perfil neurotípico. No porque las emociones sean exageradas — sino porque el sistema nervioso Asperger las procesa con más intensidad y con menos automatismos de descarga."
 cluster: "Regulación emocional Asperger"
 related: ["cerebro-asperger", "soledad-interior-asperger", "sensibilidad-sensorial-asperger"]

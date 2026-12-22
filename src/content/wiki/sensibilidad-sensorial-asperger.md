@@ -1,5 +1,5 @@
 ---
-title: "Sensibilidad Sensorial Asperger"
+title: "Sensibilidad sensorial en el Asperger"
 description: "Todo lo que necesitas saber sobre sensibilidad sensorial asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Experiencia interna Asperger"
 related: ["soledad-adultos-asperger", "intimidad-emocional-asperger", "adaptaciones-laborales-asperger"]

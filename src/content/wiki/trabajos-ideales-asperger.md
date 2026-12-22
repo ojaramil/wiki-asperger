@@ -1,5 +1,5 @@
 ---
-title: "Trabajos Ideales Asperger"
+title: "Trabajos ideales para personas Asperger"
 description: "Todo lo que necesitas saber sobre trabajos ideales asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Trabajo y vida adulta Asperger"
 related: ["fatiga-social-asperger", "pragmatica-social-asperger", "malentendidos-asperger"]

@@ -1,5 +1,5 @@
 ---
-title: "Que Es Asperger"
+title: "¿Qué es el Asperger? Significado y rasgos"
 description: "El Asperger es un perfil neurocognitivo, una forma diferente de procesar el mundo. No es un trastorno a corregir ni un diagnóstico que desapareció: es una identidad que millones de personas reconocen como propia."
 cluster: "Fundamentos del perfil Asperger"
 related: ["regulacion-emocional-asperger", "cambios-imprevistos-asperger", "buscar-profesional-asperger"]

@@ -1,5 +1,5 @@
 ---
-title: "Emociones Asperger"
+title: "Las emociones en el perfil Asperger"
 description: "Todo lo que necesitas saber sobre emociones asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Regulación emocional Asperger"
 related: ["autoconciencia-asperger", "comunidad-asperger", "relaciones-romanticas-asperger"]

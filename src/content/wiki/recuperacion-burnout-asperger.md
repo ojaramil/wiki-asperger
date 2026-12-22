@@ -1,5 +1,5 @@
 ---
-title: "Recuperacion Burnout Asperger"
+title: "Cómo recuperarse del burnout Asperger"
 description: "Todo lo que necesitas saber sobre recuperacion burnout asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Regulación emocional Asperger"
 related: ["dinamica-grupos-asperger", "conversacion-profunda-asperger", "que-es-asperger"]

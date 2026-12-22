@@ -1,5 +1,5 @@
 ---
-title: "Trabajo Asperger"
+title: "Asperger en el trabajo: inclusión laboral"
 description: "El perfil Asperger en el trabajo no es el problema. El problema es cuando el entorno laboral está diseñado para un tipo de cerebro que no es el tuyo. Qué funciona, qué no funciona y por qué — desde adentro."
 cluster: "Trabajo y vida adulta Asperger"
 related: ["autenticamente-capaces", "plan-embajador-asperger", "sensibilidad-sensorial-asperger", "evaluacion-psicologica-asperger"]

@@ -1,5 +1,5 @@
 ---
-title: "Conversacion Profunda Asperger"
+title: "Conversación profunda y Asperger"
 description: "Todo lo que necesitas saber sobre conversacion profunda asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Comunicación Asperger"
 related: ["que-es-asperger", "sarcasmo-asperger", "comunicacion-directa-asperger"]

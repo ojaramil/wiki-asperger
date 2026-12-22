@@ -1,5 +1,5 @@
 ---
-title: "Estrategias Regulacion Asperger"
+title: "Estrategias de regulación emocional para el Asperger"
 description: "Todo lo que necesitas saber sobre estrategias regulacion asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Regulación emocional Asperger"
 related: ["diagnostico-asperger", "que-es-asperger", "cerebro-asperger"]

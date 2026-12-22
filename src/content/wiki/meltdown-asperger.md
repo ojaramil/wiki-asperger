@@ -1,5 +1,5 @@
 ---
-title: "Meltdown Asperger"
+title: "Meltdown Asperger: qué es y cómo acompañarlo"
 description: "Un meltdown Asperger no es un berrinche ni una pérdida de control voluntaria. Es la respuesta neurológica involuntaria de un sistema nervioso que ha alcanzado su límite de procesamiento. No se elige. No se puede parar a voluntad mientras ocurre."
 cluster: "Regulación emocional Asperger"
 related: ["criterios-diagnosticos-asperger", "relaciones-romanticas-asperger", "que-es-asperger"]

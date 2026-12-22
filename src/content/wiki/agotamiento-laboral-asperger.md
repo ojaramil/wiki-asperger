@@ -1,5 +1,5 @@
 ---
-title: "Agotamiento Laboral Asperger"
+title: "Agotamiento laboral en el Asperger"
 description: "Todo lo que necesitas saber sobre agotamiento laboral asperger. Cómo se vive desde el perfil neurocognitivo Asperger en la vida real."
 cluster: "Trabajo y vida adulta Asperger"
 related: ["rupturas-asperger", "fortalezas-asperger", "neurodiversidad-asperger"]
